@@ -1,17 +1,34 @@
-# bmi_calculator
+# BMI Calculator App (Flutter + BLoC)
 
-A new Flutter project.
+A simple and clean BMI Calculator built using Flutter and BLoC architecture.
 
-## Getting Started
+## 🚀 Features
+- Modern UI design
+- BLoC State Management
+- BMI calculation using Service layer
+- Unit Testing (AAA Pattern)
+- Widget Testing
 
-This project is a starting point for a Flutter application.
+## 🧠 Architecture
+- BLoC for state management
+- Service class for logic (BMI calculation)
+- Clean separation between UI & logic
 
-A few resources to get you started if this is your first Flutter project:
+## 🧪 Testing
+- Unit Tests for BMI Service
+- Widget Tests for UI components
+- Using Arrange - Act - Assert pattern
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 📸 Screenshots
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Input Screen
+![input](screenshots/input.png)
+
+### Result Screen
+![result](screenshots/result.png)
+
+## ▶️ How to Run
+
+```bash
+flutter pub get
+flutter run
